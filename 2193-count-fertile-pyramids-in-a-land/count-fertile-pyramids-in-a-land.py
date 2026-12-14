@@ -17,6 +17,6 @@ class Solution:
                     dpu[i][j]=min(dpu[i+1][j-1],min(dpu[i+1][j],dpu[i+1][j+1]))+1
                 res+=dpu[i][j]
         
-        print(dpu)
-        print(dpd)
+        # print(dpu)
+        # print(dpd)
         return res
