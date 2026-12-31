@@ -34,8 +34,8 @@ public:
         visited.resize(n+1,0);
         bool ans=dfs(n,k);
         string s="";
-        cout<<res.size()<<endl;
-        cout<<ans<<endl;
+        // cout<<res.size()<<endl;
+        // cout<<ans<<endl;
         for(int i=res.size()-1;i>-1;i--){
             s+=to_string(res[i]);
         }
